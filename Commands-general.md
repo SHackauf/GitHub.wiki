@@ -1,0 +1,2 @@
+# Open user interface
+* gitk
