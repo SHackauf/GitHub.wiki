@@ -3,6 +3,7 @@
 * [github](https://github.com)
 * [git-scm](https://git-scm.com)
 * [desktop](https://desktop.github.com)
+* [git-for-windows](https://git-for-windows.github.io/)
 
 # Settings
 * [Setting up](https://help.github.com/articles/set-up-git/#setting-up-git)
