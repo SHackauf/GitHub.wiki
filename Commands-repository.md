@@ -9,4 +9,4 @@
 
 # remote
 Connect lokal repository to github.
-* git remote add origin <server>
+* git remote add origin [server]
