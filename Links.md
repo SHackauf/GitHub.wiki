@@ -5,6 +5,9 @@
 * [desktop](https://desktop.github.com)
 * [git-for-windows](https://git-for-windows.github.io/)
 
+# Visual Studio
+* [Plug In](https://visualstudio.github.com/index.html)
+
 # Settings
 * [Setting up](https://help.github.com/articles/set-up-git/#setting-up-git)
 
