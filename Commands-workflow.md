@@ -18,6 +18,9 @@ Push moves the changes from **HEAD** to **github**.
 ## Diff
 * git diff [from branchname] [to branchname]
 
+## Status
+* git status
+
 # workflow github to local
 
 **working dir** <=merge= **index (stage)** <=fetch= **HEAD** <=pull= **github**
